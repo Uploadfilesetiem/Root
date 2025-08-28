@@ -1,0 +1,31 @@
+# CARA ROOT PAKAI MAGISK
+
+Sudah Terinstall ADB & Fastboot
+
+
+- Pindahkan boot.img dari firmware ke memori internal HP (diluar folder)/terserah mau dalam folder apapun ..
+- lalu instal magisk app
+- buka magisk app dan tap tulisan  PASANG di kolom magisk
+- pilihlah " pilih dan tambal file " lalu arahkan ke boot.img yang tadi di memori internal
+- tunggu sampai selesai, jika sudah selesai
+- cek dahulu di memori internal kalian sampai menemukan bootmagiskpatched.img ( nama bisa saja acak, ini hanya contoh saja )
+- lalu pindahkan bootmagiskpatched.img ke folder adb&fastboot di PC/Laptop
+-masukan hp kalian ke mode bootloader
+- lalu buka cmd ketikan " fastboot getvar current-slot " nanti  akan ada info slot yang aktif entah a/b
+- lalu ketikan lagi " fastboot flash boot bootmagiskpatched.img "
+-jika sudah selesai ketik " fastboot reboot "
+- sampai di homescreen buka dan cek aplikasi magisk app akan ada keterangan terpasang xxxxx-delta(26301)
+-rooting selesai 
+
+
+Link Download Boot img : 
+
+Tolong perhatikan Versi OS dengan Boot.imgnya. Wajib sama.
+
+- Versi lama. 
+https://drive.google.com/drive/u/0/folders/1Sq5G7AEVtTtNwl3p60DxlLRIOw-8LFEF
+
+Boot IMG versi terbaru download sini : 
+
+boot.img v2897:
+https://drive.google.com/drive/folders/15d0Dojx8nv53Rzf6ssUbfytt2pVCpFnC
